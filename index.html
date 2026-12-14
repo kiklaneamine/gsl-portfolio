@@ -1,0 +1,862 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GSL — brand identity, packaging, art direction and interior branding for food, retail and hospitality brands.">
+  <meta property="og:title" content="GSL">
+  <meta property="og:description" content="We don't do generic. We craft brands, digital experiences and growth strategies that actually work.">
+  <meta property="og:image" content="assets/img/team-michael.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>GSL — Branding Portfolio</title>
+
+  <!-- Preload hero image for LCP -->
+  <link rel="preload" as="image" href="assets/img/team-michael.png" fetchpriority="high">
+
+  <!-- Google Fonts: Geist · Inter · Fragment Mono (from confirmed Framer source) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Inter:wght@300;400;700&amp;family=Roboto+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- FLASH MODAL -->
+  <div id="d3-flash-modal" role="dialog" aria-modal="true" aria-label="Loading">
+    <div class="d3-flash__bar"></div>
+    <div class="d3-flash__logo">GSL<span>+</span></div>
+    <div class="d3-flash__cover"></div>
+  </div>
+
+  <!-- Skip to content (Accessibility) -->
+  <a href="#main-content" class="cpf-skip-link">Skip to content</a>
+
+  <!-- =============================================
+       SECTION: Institutional Header & Console
+       ============================================= -->
+  <header class="cpf-header" id="site-header">
+    
+    <!-- Top Console Row (Status Bar) -->
+    <div class="cpf-header__console">
+      <div class="cpf-header__console-inner">
+        <div class="cpf-header__status">
+          <span class="cpf-header__dot"></span>
+          <span class="cpf-header__label">INDEPENDENT DESIGN STUDIO</span>
+          
+          <span class="cpf-header__label">STRATEGIC BRANDING &amp; DIGITAL</span>
+        </div>
+        <div class="cpf-header__meta">
+          <span class="cpf-header__label">LOCATION: <span class="val">KUWAIT CITY, KW</span></span>
+          
+          <span class="cpf-header__clock" id="header-clock">--:--:-- GMT</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Navigation Row -->
+    <nav class="cpf-header__main" aria-label="Primary Menu">
+      <div class="cpf-header__nav-inner">
+        
+        <!-- Logo -->
+        <a href="index.html" class="cpf-header__logo" aria-label="GSL Home">
+          GSL<span class="plus">+</span>
+        </a>
+
+        <!-- Menu Links -->
+        <ul class="cpf-header__menu">
+          <li class="cpf-header__item"><a href="index.html" class="cpf-header__link">Home</a></li>
+          <li class="cpf-header__item"><a href="work.html" class="cpf-header__link">Work</a></li>
+          <li class="cpf-header__item"><a href="about.html" class="cpf-header__link">About</a></li>
+          <li class="cpf-header__item"><a href="contact.html" class="cpf-header__link">Contact</a></li>
+        </ul>
+
+        <!-- Console Trigger / Burger -->
+        <button class="cpf-header__burger" id="nav-burger" aria-label="Toggle Menu" aria-expanded="false">
+          <span class="line"></span>
+          <span class="line"></span>
+        </button>
+
+      </div>
+    </nav>
+
+    <!-- Slide-in Right Menu Drawer (EDITORIAL RESTORED) -->
+    <div class="cpf-drawer" id="nav-drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Site navigation">
+      
+      <!-- Close Button -->
+      <button class="cpf-drawer__close" id="nav-close" aria-label="Close navigation menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+              <!-- Brand Hub Section -->
+        <div class="cpf-drawer__top">
+        <span class="cpf-drawer__label">Menu</span>
+        <nav class="cpf-drawer__nav" aria-label="Drawer Navigation">
+          <ul class="cpf-drawer__list">
+            <li class="cpf-drawer__item"><a href="index.html" class="cpf-drawer__link">Home</a></li>
+            <li class="cpf-drawer__item"><a href="work.html" class="cpf-drawer__link">Work</a></li>
+            <li class="cpf-drawer__item"><a href="about.html" class="cpf-drawer__link">About</a></li>
+            <li class="cpf-drawer__item"><a href="contact.html" class="cpf-drawer__link">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- Middle Contact/Socials Section -->
+      <div class="cpf-drawer__mid">
+        <div class="cpf-drawer__contact">
+          <p class="cpf-drawer__tiny-label">Let's Talk</p>
+          <a href="mailto:hello@gsl.studio" class="cpf-drawer__email-wrapper"><span class="cpf-drawer__email">hello@gsl.studio +</span></a>
+          <p class="cpf-drawer__location">
+            <span class="cpf-drawer__city">Kuwait City (KWT)</span>
+            <span class="cpf-drawer__time" id="drawer-clock" aria-live="polite"></span>
+          </p>
+        </div>
+
+        <div class="cpf-drawer__socials">
+          <p class="cpf-drawer__tiny-label">Socials</p>
+          <ul class="cpf-drawer__socials-list">
+            <li><a href="#" class="cpf-drawer__social-link" aria-label="Twitter">X</a></li>
+            <li><a href="#" class="cpf-drawer__social-link" aria-label="Instagram">IG</a></li>
+            <li><a href="#" class="cpf-drawer__social-link" aria-label="Dribbble">DR</a></li>
+            <li><a href="#" class="cpf-drawer__social-link" aria-label="LinkedIn">IN</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom Legal Section -->
+      <div class="cpf-drawer__legal">
+        <div class="cpf-drawer__legal-links">
+          <a href="#" class="cpf-drawer__legal-link">Privacy Policy ↗</a>
+          <a href="#" class="cpf-drawer__legal-link">Terms of Service ↗</a>
+        </div>
+        <span class="cpf-drawer__legal-copy">© 2026 GSL</span>
+      </div>
+
+    </div><!-- /.cpf-drawer -->
+
+    <!-- Overlay backdrop -->
+    <div class="cpf-nav__overlay" id="nav-overlay" aria-hidden="true" data-component="overlay"></div>
+
+  </header>
+  <!-- HEADER END -->
+
+  <!-- Main Content -->
+  <main id="main-content">
+
+    <section class="tft-master-screen" id="wp-block-master-screen" aria-label="Institutional Experience Slider">
+      
+      <!-- Atmosphere & Overlays -->
+      <div class="tft-master-screen__atmosphere">
+        <div class="scanlines"></div>
+        <div class="grain"></div>
+        <div class="vignette"></div>
+        <div class="brackets top-left">[</div>
+        <div class="brackets top-right">]</div>
+        <div class="brackets bottom-left">[</div>
+        <div class="brackets bottom-right">]</div>
+      </div>
+
+      <!-- MASTER SLIDER LAYERS -->
+      <div class="tft-master-screen__scenes" id="master-scene-container">
+        <!-- Scene 0: Core Brand Video -->
+        <div class="tft-scene is-active" data-scene="0">
+                 <img src="assets/img/projects/Mama-Rita/hero.jpg" alt="Mama Rita" class="tft-scene__media" loading="lazy">
+          <div class="tft-scene__overlay"></div>
+        </div>
+        
+        <!-- Scene 1: GSL -->
+        <div class="tft-scene" data-scene="1">
+          <img src="assets/img/projects/Intoku/hero.jpg" alt="Intoku" class="tft-scene__media" loading="lazy">
+          <div class="tft-scene__overlay"></div>
+        </div>
+
+        <!-- Scene 2: Ephemeral -->
+        <div class="tft-scene" data-scene="2">
+          <img src="assets/img/projects/Silent-Project/hero.jpg" alt="Silent Project" class="tft-scene__media" loading="lazy">
+          <div class="tft-scene__overlay"></div>
+        </div>
+
+        <!-- Scene 3: Night City -->
+        <div class="tft-scene" data-scene="3">
+          <img src="assets/img/projects/Bushido-Bandit/hero.jpg" alt="Bushido Bandit" class="tft-scene__media" loading="lazy">
+          <div class="tft-scene__overlay"></div>
+        </div>
+
+        <!-- Scene 4: Horizon -->
+        <div class="tft-scene" data-scene="4">
+          <img src="assets/img/projects/Mama-Rita/hero.jpg" alt="Mama Rita" class="tft-scene__media" loading="lazy">
+          <div class="tft-scene__overlay"></div>
+        </div>
+      </div>
+
+      <!-- MASTER TYPOGRAPHY ASSEMBLY -->
+      <div class="tft-master-screen__content">
+        <h1 class="tft-master-screen__title">
+          <span class="word-1">GSL<sup class="reg">®</sup></span>
+          <span class="word-2">Portfolio</span>
+        </h1>
+        
+        <!-- Institutional Project Meta -->
+        <div class="tft-master-screen__meta">
+          <div class="item">
+            <span class="label">SECTOR</span>
+            <span class="val">BRAND ARCHITECTURE</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- SIDEBAR ARCHIVE NAVIGATION (High-Fidelity) -->
+      <nav class="tft-archives" aria-label="Archive Navigation">
+        <ul class="tft-archives__list">
+          <li class="tft-archives__item is-active" data-trigger="0">
+            <div class="preview"><img src="assets/img/projects/Mama-Rita/hero.jpg" alt="Mama Rita" loading="lazy"></div>
+            <div class="info">
+              <span class="num">01 — BRANDING</span>
+              <h3 class="name">Mama Rita</h3>
+            </div>
+            <div class="line"></div>
+          </li>
+          <li class="tft-archives__item" data-trigger="1">
+            <div class="preview"><img src="assets/img/projects/Intoku/hero.jpg" alt="Intoku" loading="lazy"></div>
+            <div class="info">
+              <span class="num">02 — BRANDING</span>
+              <h3 class="name">Intoku</h3>
+            </div>
+            <div class="line"></div>
+          </li>
+          <li class="tft-archives__item" data-trigger="2">
+            <div class="preview"><img src="assets/img/projects/Silent-Project/hero.jpg" alt="Silent Project" loading="lazy"></div>
+            <div class="info">
+              <span class="num">03 — BRANDING</span>
+              <h3 class="name">Silent Project</h3>
+            </div>
+            <div class="line"></div>
+          </li>
+          <li class="tft-archives__item" data-trigger="3">
+            <div class="preview"><img src="assets/img/projects/Bushido-Bandit/hero.jpg" alt="Bushido Bandit" loading="lazy"></div>
+            <div class="info">
+              <span class="num">04 — BRANDING</span>
+              <h3 class="name">Bushido Bandit</h3>
+            </div>
+            <div class="line"></div>
+          </li>
+          <li class="tft-archives__item" data-trigger="4">
+            <div class="preview"><img src="assets/img/projects/Mama-Rita/hero.jpg" alt="Mama Rita" loading="lazy"></div>
+            <div class="info">
+              <span class="num">05 — BRANDING</span>
+              <h3 class="name">Mama Rita</h3>
+            </div>
+            <div class="line"></div>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Bottom Mission Ticker -->
+      <div class="tft-master-screen__ticker">
+        <div class="ticker-inner">
+          <span class="msg">BRAND SYSTEMS FOR FOOD, RETAIL &amp; HOSPITALITY.</span>
+          <span class="msg">IDENTITY, PACKAGING, INTERIORS &amp; MERCHANDISE.</span>
+          <span class="msg">34 BRANDS BUILT ACROSS KUWAIT, DUBAI &amp; BEYOND.</span>
+        </div>
+      </div>
+
+    </section>
+    <!-- END: Hero -->
+
+    <!-- =============================================
+         SECTION: GSL Bento Portfolio
+         ============================================= -->
+    <!-- =============================================
+         SECTION: GSL Portfolio Grid
+         SHOT REF: user reference image (Selected Works)
+         ============================================= -->
+    <section class="tft-portfolio" id="wp-block-portfolio" aria-labelledby="portfolio-title">
+      <div class="tft-portfolio__container">
+        
+        <header class="tft-portfolio__header">
+          <div class="tft-portfolio__title-group">
+            <span class="tft-portfolio__badge">PROJECT ARCHIVE (34)</span>
+            <h2 class="tft-portfolio__title" id="portfolio-title">Selected<br>Works.</h2>
+          </div>
+
+          <nav class="tft-filter-bar" aria-label="Portfolio Filters">
+            <button class="tft-filter-btn is-active" data-filter="all">All</button>
+            <button class="tft-filter-btn" data-filter="packaging">Packaging</button>
+            <button class="tft-filter-btn" data-filter="social">Social</button>
+          </nav>
+        </header>
+
+        <div class="tft-portfolio__grid" id="portfolio-grid">
+          <article class="tft-portfolio__card tft-portfolio__card--featured fade-in" data-category="packaging">
+            <a href="work-mama-rita.html" class="tft-portfolio__card-link">
+              <header class="tft-portfolio__card-header">
+                <h2 class="tft-portfolio__card-title">Mama Rita</h2>
+                <div class="tft-portfolio__card-dots">•••</div>
+              </header>
+              <figure class="tft-portfolio__card-media">
+                <span class="tft-portfolio__card-index">[01]</span>
+                <img src="assets/img/projects/Mama-Rita/hero.jpg" alt="Mama Rita" class="tft-portfolio__card-img" loading="lazy">
+                <div class="tft-portfolio__card-overlay">
+                  <div class="tft-portfolio__card-logo-box">
+                    <img src="assets/img/projects/Mama-Rita/logo.png" alt="Mama Rita" class="tft-portfolio__card-logo-img" loading="lazy">
+                  </div>
+                </div>
+              </figure>
+              <footer class="tft-portfolio__card-footer">
+                <p class="tft-portfolio__card-desc">Warm, wholesome identity and packaging for a mother-daughter home-cooked me…</p>
+                <span class="tft-portfolio__card-badge">Branding</span>
+              </footer>
+            </a>
+          </article>
+
+          <article class="tft-portfolio__card tft-portfolio__card--tall fade-in" data-category="social">
+            <a href="work-intoku.html" class="tft-portfolio__card-link">
+              <header class="tft-portfolio__card-header">
+                <h2 class="tft-portfolio__card-title">Intoku</h2>
+                <div class="tft-portfolio__card-dots">•••</div>
+              </header>
+              <figure class="tft-portfolio__card-media">
+                <span class="tft-portfolio__card-index">[02]</span>
+                <img src="assets/img/projects/Intoku/hero.jpg" alt="Intoku" class="tft-portfolio__card-img" loading="lazy">
+                <div class="tft-portfolio__card-overlay">
+                  <div class="tft-portfolio__card-logo-box">
+                    <img src="assets/img/projects/Intoku/logo.png" alt="Intoku" class="tft-portfolio__card-logo-img" loading="lazy">
+                  </div>
+                </div>
+              </figure>
+              <footer class="tft-portfolio__card-footer">
+                <p class="tft-portfolio__card-desc">Simple, colourful brand built around the meaning &#x27;good done in secret&#x27;.</p>
+                <span class="tft-portfolio__card-badge">Branding</span>
+              </footer>
+            </a>
+          </article>
+
+          <article class="tft-portfolio__card fade-in" data-category="packaging">
+            <a href="work-silent-project.html" class="tft-portfolio__card-link">
+              <header class="tft-portfolio__card-header">
+                <h2 class="tft-portfolio__card-title">Silent Project</h2>
+                <div class="tft-portfolio__card-dots">•••</div>
+              </header>
+              <figure class="tft-portfolio__card-media">
+                <span class="tft-portfolio__card-index">[03]</span>
+                <img src="assets/img/projects/Silent-Project/hero.jpg" alt="Silent Project" class="tft-portfolio__card-img" loading="lazy">
+                <div class="tft-portfolio__card-overlay">
+                  <div class="tft-portfolio__card-logo-box">
+                    <img src="assets/img/projects/Silent-Project/logo.png" alt="Silent Project" class="tft-portfolio__card-logo-img" loading="lazy">
+                  </div>
+                </div>
+              </figure>
+              <footer class="tft-portfolio__card-footer">
+                <p class="tft-portfolio__card-desc">Impactful identity for a bottled drink brand - &#x27;Silence tastes good&#x27;.</p>
+                <span class="tft-portfolio__card-badge">Branding</span>
+              </footer>
+            </a>
+          </article>
+
+          <article class="tft-portfolio__card fade-in" data-category="packaging">
+            <a href="work-bushido-bandit.html" class="tft-portfolio__card-link">
+              <header class="tft-portfolio__card-header">
+                <h2 class="tft-portfolio__card-title">Bushido Bandit</h2>
+                <div class="tft-portfolio__card-dots">•••</div>
+              </header>
+              <figure class="tft-portfolio__card-media">
+                <span class="tft-portfolio__card-index">[04]</span>
+                <img src="assets/img/projects/Bushido-Bandit/hero.jpg" alt="Bushido Bandit" class="tft-portfolio__card-img" loading="lazy">
+                <div class="tft-portfolio__card-overlay">
+                  <div class="tft-portfolio__card-logo-box">
+                    <img src="assets/img/projects/Bushido-Bandit/logo.png" alt="Bushido Bandit" class="tft-portfolio__card-logo-img" loading="lazy">
+                  </div>
+                </div>
+              </figure>
+              <footer class="tft-portfolio__card-footer">
+                <p class="tft-portfolio__card-desc">Illustrated brand and packaging for an independent coffee roaster.</p>
+                <span class="tft-portfolio__card-badge">Branding</span>
+              </footer>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION_START: Why Choose Us -->
+    <section class="cpf-foundation" id="foundation" aria-labelledby="foundation-heading">
+      <div class="cpf-foundation__container">
+        <header class="cpf-foundation__header">
+          <div class="cpf-foundation__badge"><span>+</span> THE GSL ETHOS</div>
+          <h2 class="cpf-foundation__title" id="foundation-heading">How we think.</h2>
+        </header>
+
+        <div class="cpf-foundation__grid">
+          <!-- Main Media Card -->
+          <div class="cpf-foundation__card cpf-foundation__card--media">
+            <figure class="cpf-foundation__media-wrap">
+              <div class="cpf-foundation__scanline"></div>
+              <img src="assets/img/strategic-foundation.png" alt="Strategic Foundation" class="cpf-foundation__img" loading="lazy">
+              <div class="cpf-foundation__overlay">
+                <span class="label">THE ARCHIVE</span>
+                <span class="status">GSL © 2026</span>
+              </div>
+            </figure>
+          </div>
+
+          <!-- Insight Card (Copy) -->
+          <div class="cpf-foundation__card cpf-foundation__card--insight">
+            <p class="cpf-foundation__text">
+              <strong>Detail is everything.</strong> A brand only feels real when it holds up on a paper cup, a menu, a shopfront and a phone screen. Every project here was built as one system, applied without shortcuts.
+            </p>
+            <div class="cpf-foundation__visual-line"></div>
+          </div>
+
+          <!-- Stat Card 01 -->
+          <div class="cpf-foundation__card cpf-foundation__card--stat">
+            <div class="cpf-foundation__stat-meta">
+              <span class="label">BRANDS DELIVERED</span>
+              <span class="num">01</span>
+            </div>
+            <div class="cpf-foundation__stat-val">34</div>
+          </div>
+
+          <!-- Stat Card 02 -->
+          <div class="cpf-foundation__card cpf-foundation__card--stat">
+            <div class="cpf-foundation__stat-meta">
+              <span class="label">SECTORS</span>
+              <span class="num">02</span>
+            </div>
+            <div class="cpf-foundation__stat-val">10</div>
+          </div>
+
+          <!-- Wide Feature Card -->
+          <div class="cpf-foundation__card cpf-foundation__card--wide">
+            <h3 class="cpf-foundation__subtitle">One rule set.</h3>
+            <p class="cpf-foundation__desc">Restrained palettes, hard-working typography and production-ready artwork. The goal is never decoration — it is recognition that still works five years and forty touchpoints later.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- SECTION_END: Why Choose Us -->
+
+    <!-- SECTION_START: Services -->
+    <section class="cpf-services" id="wp-block-services" aria-labelledby="services-heading">
+      <div class="cpf-services__container">
+        
+        <div class="cpf-services__header">
+          <div class="cpf-services__badge">
+            <span class="cpf-services__badge-icon" aria-hidden="true">
+              <svg viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="7" cy="7" r="7" fill="white"></circle>
+                <path d="M7 4V10M4 7H10" stroke="#0a0a0a" stroke-width="1.5" stroke-linecap="round"></path>
+              </svg>
+            </span>
+            <span class="cpf-services__badge-text">What we do</span>
+          </div>
+          <h2 class="cpf-services__title" id="services-heading">
+            Services.<sup class="cpf-services__count">(4)</sup>
+          </h2>
+        </div>
+
+        <ul class="cpf-services__accordion">
+          
+          <li class="cpf-services__item is-active" data-service-item="">
+            <div class="cpf-services__item-num">(001)</div>
+            <div class="cpf-services__item-main">
+               <h3 class="cpf-services__item-title-closed">Brand identity &amp; logo systems</h3>
+               <div class="cpf-services__item-panel">
+                 <figure class="cpf-services__item-media">
+                   <img src="assets/img/projects/Blank-Sphere/hero.jpg" alt="Brand identity" loading="lazy" class="cpf-services__img">
+                 </figure>
+                 <div class="cpf-services__item-info">
+                   <h3 class="cpf-services__item-title-open">Brand identity &amp;<br>logo systems</h3>
+                   <p class="cpf-services__item-desc">Complete identity architecture — wordmark, monogram, colour, typography and the rules that keep them consistent everywhere.</p>
+                 </div>
+                 <div class="cpf-services__item-cats">
+                   <span class="cpf-services__cat-label">Categories</span>
+                   <ul class="cpf-services__cat-list">
+                     <li class="cpf-services__cat-pill">Logo systems</li>
+                     <li class="cpf-services__cat-pill">Monograms</li>
+                     <li class="cpf-services__cat-pill">Rebranding</li>
+                     <li class="cpf-services__cat-pill">Typography</li>
+                     <li class="cpf-services__cat-pill">Guidelines</li>
+                     <li class="cpf-services__cat-pill">Colour systems</li>
+                     <li class="cpf-services__cat-pill cpf-services__cat-pill--dark">6+</li>
+                   </ul>
+                 </div>
+               </div>
+            </div>
+            <div class="cpf-services__action">
+              <button class="cpf-services__toggle" aria-expanded="true" aria-label="Toggle service details" data-service-toggle="">
+                <span class="cpf-services__icon-plus"></span>
+                <span class="cpf-services__icon-minus" style="display:none;"></span>
+              </button>
+            </div>
+          </li>
+          
+          <li class="cpf-services__item" data-service-item="">
+            <div class="cpf-services__item-num">(002)</div>
+            <div class="cpf-services__item-main">
+               <h3 class="cpf-services__item-title-closed">Packaging design</h3>
+               <div class="cpf-services__item-panel">
+                 <figure class="cpf-services__item-media">
+                   <img src="assets/img/projects/Burger-King-World-Cup-2018/hero.jpg" alt="Packaging design" loading="lazy" class="cpf-services__img">
+                 </figure>
+                 <div class="cpf-services__item-info">
+                   <h3 class="cpf-services__item-title-open">Packaging<br>design</h3>
+                   <p class="cpf-services__item-desc">Shelf-ready packaging systems built to survive print, production and retail reality — cups, boxes, bags, wraps and labels.</p>
+                 </div>
+                 <div class="cpf-services__item-cats">
+                   <span class="cpf-services__cat-label">Categories</span>
+                   <ul class="cpf-services__cat-list">
+                     <li class="cpf-services__cat-pill">Structural design</li>
+                     <li class="cpf-services__cat-pill">Label systems</li>
+                     <li class="cpf-services__cat-pill">Print production</li>
+                     <li class="cpf-services__cat-pill cpf-services__cat-pill--dark">12+</li>
+                   </ul>
+                 </div>
+               </div>
+            </div>
+            <div class="cpf-services__action">
+              <button class="cpf-services__toggle" aria-expanded="false" aria-label="Toggle service details" data-service-toggle="">
+                <span class="cpf-services__icon-plus"></span>
+                <span class="cpf-services__icon-minus" style="display:none;"></span>
+              </button>
+            </div>
+          </li>
+
+          <li class="cpf-services__item" data-service-item="">
+            <div class="cpf-services__item-num">(003)</div>
+            <div class="cpf-services__item-main">
+               <h3 class="cpf-services__item-title-closed">Art direction &amp; illustration</h3>
+               <div class="cpf-services__item-panel">
+                 <figure class="cpf-services__item-media">
+                   <img src="assets/img/projects/Joystixx/hero.jpg" alt="Art direction" loading="lazy" class="cpf-services__img">
+                 </figure>
+                 <div class="cpf-services__item-info">
+                   <h3 class="cpf-services__item-title-open">Art direction &amp;<br>illustration</h3>
+                   <p class="cpf-services__item-desc">Editorial and illustrative direction that gives an identity a voice — campaign art, character systems and launch visuals.</p>
+                 </div>
+                 <div class="cpf-services__item-cats">
+                   <span class="cpf-services__cat-label">Categories</span>
+                   <ul class="cpf-services__cat-list">
+                     <li class="cpf-services__cat-pill">Illustration</li>
+                     <li class="cpf-services__cat-pill">Campaign art</li>
+                     <li class="cpf-services__cat-pill">Editorial layout</li>
+                     <li class="cpf-services__cat-pill">Photo direction</li>
+                     <li class="cpf-services__cat-pill cpf-services__cat-pill--dark">4+</li>
+                   </ul>
+                 </div>
+               </div>
+            </div>
+            <div class="cpf-services__action">
+              <button class="cpf-services__toggle" aria-expanded="false" aria-label="Toggle service details" data-service-toggle="">
+                <span class="cpf-services__icon-plus"></span>
+                <span class="cpf-services__icon-minus" style="display:none;"></span>
+              </button>
+            </div>
+          </li>
+
+          <li class="cpf-services__item" data-service-item="">
+            <div class="cpf-services__item-num">(004)</div>
+            <div class="cpf-services__item-main">
+               <h3 class="cpf-services__item-title-closed">Interior branding</h3>
+               <div class="cpf-services__item-panel">
+                 <figure class="cpf-services__item-media">
+                   <img src="assets/img/projects/Naturae-Salon/hero.jpg" alt="Interior branding" loading="lazy" class="cpf-services__img">
+                 </figure>
+                 <div class="cpf-services__item-info">
+                   <h3 class="cpf-services__item-title-open">Interior<br>branding</h3>
+                   <p class="cpf-services__item-desc">Retail and hospitality spaces where the identity becomes something you walk through — signage, surfaces and menu systems.</p>
+                 </div>
+                 <div class="cpf-services__item-cats">
+                   <span class="cpf-services__cat-label">Categories</span>
+                   <ul class="cpf-services__cat-list">
+                     <li class="cpf-services__cat-pill">Signage</li>
+                     <li class="cpf-services__cat-pill">Menu systems</li>
+                     <li class="cpf-services__cat-pill">Environmental graphics</li>
+                     <li class="cpf-services__cat-pill cpf-services__cat-pill--dark">3+</li>
+                   </ul>
+                 </div>
+               </div>
+            </div>
+            <div class="cpf-services__action">
+              <button class="cpf-services__toggle" aria-expanded="false" aria-label="Toggle service details" data-service-toggle="">
+                <span class="cpf-services__icon-plus"></span>
+                <span class="cpf-services__icon-minus" style="display:none;"></span>
+              </button>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- =============================================
+         SECTION: The Team
+         SHOT REF: User Provided Image
+         STATUS: Draft / WP-Ready
+         ============================================= -->
+
+    <!-- =============================================
+         SECTION: Architects Collective (Editorial)
+         ============================================= -->
+    <section class="cpf-architects" id="team" aria-labelledby="architects-heading">
+      <div class="cpf-architects__container">
+        <div class="cpf-architects__layout">
+          <div class="cpf-architects__intel">
+            <span class="cpf-architects__tag">+ THE COLLECTIVE</span>
+            <h2 class="cpf-architects__title" id="architects-heading">
+              The Disciplines <br>
+              <span class="dim">Behind The Projects.</span>
+            </h2>
+            <div class="cpf-architects__desc">
+              <p>A single studio practice spanning strategy, identity, packaging and art direction &mdash; one system, applied across 34 brands.</p>
+            </div>
+          </div>
+
+          <div class="cpf-architects__collection">
+            <article class="cpf-architects__card">
+              <figure class="photo">
+                <img src="assets/img/team-1.png" alt="Identity systems" loading="lazy">
+                <div class="overlay"><span class="role">DISCIPLINE</span></div>
+              </figure>
+              <div class="info">
+                <h3 class="name">Identity Systems</h3>
+                <span class="studio">Strategy &middot; Naming</span>
+              </div>
+            </article>
+
+            <article class="cpf-architects__card">
+              <figure class="photo">
+                <img src="assets/img/team-2.png" alt="Packaging design" loading="lazy">
+                <div class="overlay"><span class="role">DISCIPLINE</span></div>
+              </figure>
+              <div class="info">
+                <h3 class="name">Packaging Design</h3>
+                <span class="studio">Structure &middot; Print</span>
+              </div>
+            </article>
+
+            <article class="cpf-architects__card secondary">
+              <figure class="photo">
+                <img src="assets/img/team-3.png" alt="Art direction" loading="lazy">
+                <div class="overlay"><span class="role">DISCIPLINE</span></div>
+              </figure>
+              <div class="info">
+                <h3 class="name">Art Direction</h3>
+                <span class="studio">Campaign &middot; Image</span>
+              </div>
+            </article>
+
+            <article class="cpf-architects__card secondary">
+              <figure class="photo">
+                <img src="assets/img/team-4.png" alt="Digital design" loading="lazy">
+                <div class="overlay"><span class="role">DISCIPLINE</span></div>
+              </figure>
+              <div class="info">
+                <h3 class="name">Digital Design</h3>
+                <span class="studio">Web &middot; Motion</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         SECTION: Project Analytics (Performance)
+         ============================================= -->
+    <section class="cpf-analytics" id="case-study" aria-labelledby="analytics-heading">
+      <div class="cpf-analytics__container">
+        <header class="cpf-analytics__header">
+          <div class="cpf-analytics__badge"><span>+</span> CASE STUDY</div>
+          <h2 class="cpf-analytics__title" id="analytics-heading">The archive in numbers.</h2>
+        </header>
+
+        <div class="cpf-analytics__grid">
+          <article class="cpf-analytics__hero" aria-label="Analytics Hero">
+            <figure class="cpf-analytics__img-wrap">
+              <img src="assets/img/projects/Blank-Sphere/hero.jpg" alt="Selected brand work" class="cpf-analytics__hero-img" loading="lazy">
+              <div class="cpf-analytics__hero-data">
+                <span class="brand">GSL</span>
+                <span class="category">SELECTED WORK</span>
+              </div>
+            </figure>
+          </article>
+
+          <div class="cpf-analytics__bento">
+            <div class="cpf-analytics__card">
+              <span class="card-tag">Projects delivered</span>
+              <div class="card-main"><h3 class="val">34</h3><p class="txt">Brand identities built across packaging, merchandise, print and interiors.</p></div>
+            </div>
+            <div class="cpf-analytics__card cpf-analytics__card--center">
+              <div class="gauge-display">
+                <div class="gauge-val">10</div>
+                <span class="gauge-label">SECTORS COVERED</span>
+              </div>
+            </div>
+            <div class="cpf-analytics__card cpf-analytics__card--quote">
+              <p class="quote">"A brand is a system, not a logo — every asset in this archive follows one rule set."</p>
+              <div class="profile"><img src="assets/img/team-2.png" alt="Selected Client" class="avatar" loading="lazy"><span class="name">GSL</span></div>
+            </div>
+            <div class="cpf-analytics__card">
+              <span class="card-tag">Assets archived</span>
+              <div class="card-main"><h3 class="val">478</h3><p class="txt">Native-resolution images, 300 DPI page renders and full project specs.</p></div>
+              <div class="growth-mini"><div class="bar" style="height: 30%;"></div><div class="bar" style="height: 50%;"></div><div class="bar" style="height: 40%;"></div><div class="bar highlight" style="height: 90%;"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         SECTION: Investment Strategy
+         ============================================= -->
+    <section class="cpf-investment" id="pricing" aria-labelledby="investment-heading">
+      <div class="cpf-investment__container">
+        <header class="cpf-investment__header">
+          <div class="cpf-investment__badge"><span>+</span> THE INVESTMENT</div>
+          <h2 class="cpf-investment__title" id="investment-heading">Ways to work together.</h2>
+          <p class="cpf-investment__desc">Three engagement models, one standard of craft. Pick the scope that matches where your brand is today.</p>
+        </header>
+
+        <div class="cpf-investment__grid">
+          <article class="cpf-investment__card">
+            <header class="cpf-investment__card-header"><h3 class="title">Identity</h3><p class="sub">Logo, palette, typography.</p></header>
+            <div class="cpf-investment__price"><span class="currency"></span><span class="amount">02–03</span><span class="period">WEEKS</span></div>
+            <ul class="cpf-investment__features"><li><span>+</span> Logo &amp; Wordmark System</li><li><span>+</span> Colour &amp; Type System</li><li><span>+</span> Core Brand Applications</li><li><span>+</span> Brand Guideline PDF</li></ul>
+            <a href="#contact" class="cpf-investment__btn">START A PROJECT</a>
+          </article>
+
+          <article class="cpf-investment__card cpf-investment__card--featured">
+            <div class="cpf-investment__popular-tag">MOST POPULAR</div>
+            <header class="cpf-investment__card-header"><h3 class="title">Brand System</h3><p class="sub">Identity plus packaging and merch.</p></header>
+            <div class="cpf-investment__price"><span class="currency"></span><span class="amount">04–06</span><span class="period">WEEKS</span></div>
+            <ul class="cpf-investment__features"><li><span>+</span> Full Identity System</li><li><span>+</span> Packaging Suite</li><li><span>+</span> Merchandise &amp; Print</li><li><span>+</span> Launch Asset Kit</li></ul>
+            <a href="#contact" class="cpf-investment__btn cpf-investment__btn--gold">SCALE YOUR VISION</a>
+          </article>
+
+          <div class="cpf-investment__col-group">
+            <article class="cpf-investment__card cpf-investment__card--compact">
+              <header class="cpf-investment__card-header"><h3 class="title">Full Rollout</h3><p class="sub">Interiors, events, social.</p></header>
+              <div class="cpf-investment__price-min"><span class="label">Scope</span><span class="amount">ON REQUEST</span></div>
+              <a href="#contact" class="cpf-investment__btn--outline">CONTACT US ↗</a>
+            </article>
+            <article class="cpf-investment__card cpf-investment__card--partner" aria-label="Investment Partner">
+              <div class="profile"><img src="assets/img/team-5.png" alt="GSL" class="img" loading="lazy"><div class="meta"><span class="name">GSL</span><span class="role">NEW BUSINESS</span></div></div>
+              <p class="txt">Tell us about your project and we'll get back to you within 24 hours.</p>
+              <div class="slots"><span>•</span> 2 SLOTS OPEN / Q1 '27</div>
+              <a href="#contact" class="btn-brief">BOOK A CALL</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cpf-insights" id="wp-block-insights" aria-labelledby="insights-title">
+      <div class="cpf-insights__container">
+        <header class="cpf-insights__header"><div class="cpf-insights__heading-wrap"><h2 class="cpf-insights__title" id="insights-title">Notes from <span class="cpf-insights__title-gray">the</span><br>studio.</h2></div><div class="cpf-insights__meta"><p class="cpf-insights__desc">Short reads on identity, packaging, and building brand systems that survive scale.</p><a href="work.html" class="cpf-insights__all-btn">EXPLORE WORK <span class="cpf-insights__all-dot"></span></a></div></header>
+        <div class="cpf-insights__grid">
+          <article class="cpf-insights__card cpf-insights__card--small fade-in"><div class="cpf-insights__card-top"><figure class="cpf-insights__card-avatar"><img src="assets/img/insight-1.png" alt="Writer" loading="lazy"></figure><div class="cpf-insights__card-category">Packaging</div></div><div class="cpf-insights__card-content"><time class="cpf-insights__card-date" datetime="2026-02-02">February 2, 2026</time><h3 class="cpf-insights__card-title">Why packaging is a brand&rsquo;s first physical touchpoint</h3><p class="cpf-insights__card-text">From shelf impact to unboxing, the package carries more brand weight than any campaign.</p></div></article>
+          <article class="cpf-insights__card cpf-insights__card--small fade-in" style="transition-delay: 0.1s;"><div class="cpf-insights__card-top"><figure class="cpf-insights__card-avatar"><img src="assets/img/insight-2.png" alt="Writer" loading="lazy"></figure><div class="cpf-insights__card-category">Branding</div></div><div class="cpf-insights__card-content"><time class="cpf-insights__card-date" datetime="2026-01-26">January 26, 2026</time><h3 class="cpf-insights__card-title">Colour psychology in brand systems</h3><p class="cpf-insights__card-text">Colors influence emotions and decisions. Here's how to use them strategically in branding.</p></div></article>
+          <article class="cpf-insights__card cpf-insights__card--large fade-in" style="transition-delay: 0.2s;"><figure class="cpf-insights__card-bg"><img src="assets/img/insight-3.png" alt="Digital Trends" loading="lazy"><div class="cpf-insights__card-overlay"></div></figure><div class="cpf-insights__card-category">Intel</div><div class="cpf-insights__card-content"><time class="cpf-insights__card-date" datetime="2026-03-01">March 1, 2026</time><h2 class="cpf-insights__card-title-lg">Building a logo<br>system that scales.</h2></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cpf-faq" id="faq" aria-labelledby="faq-heading">
+      <div class="cpf-faq__container">
+        <div class="cpf-faq__grid">
+          <div class="cpf-faq__editorial"><h2 class="cpf-faq__heading" id="faq-heading">FAQ<span class="dot">.</span></h2><div class="cpf-faq__sub-wrap"><p class="cpf-faq__subtitle">Everything you need to know about how we work and what to expect.</p><div class="cpf-faq__editorial-plus">+</div></div></div>
+          <div class="cpf-faq__accordion">
+            <div class="cpf-faq__item" data-faq-item=""><button class="cpf-faq__trigger" data-faq-trigger="" aria-expanded="false"><span class="cpf-faq__question">How long does a brand identity take?</span><span class="cpf-faq__icon-wrap"><span class="cpf-faq__icon-plus"></span></span></button><div class="cpf-faq__panel"><div class="cpf-faq__content"><p>A focused identity runs 2–3 weeks. A full system with packaging, merchandise and interiors takes 4–6 weeks, depending on how many applications and production rounds are involved.</p></div></div></div>
+            <div class="cpf-faq__item" data-faq-item=""><button class="cpf-faq__trigger" data-faq-trigger="" aria-expanded="false"><span class="cpf-faq__question">Do you work from existing brand assets?</span><span class="cpf-faq__icon-wrap"><span class="cpf-faq__icon-plus"></span></span></button><div class="cpf-faq__panel"><div class="cpf-faq__content"><p>If you already have a logo, the system gets built around it. If not, identity starts from scratch — mark, palette, typography and the rules that hold them together.</p></div></div></div>
+            <div class="cpf-faq__item" data-faq-item=""><button class="cpf-faq__trigger" data-faq-trigger="" aria-expanded="false"><span class="cpf-faq__question">What's included in a packaging project?</span><span class="cpf-faq__icon-wrap"><span class="cpf-faq__icon-plus"></span></span></button><div class="cpf-faq__panel"><div class="cpf-faq__content"><p>Structural direction, label and artwork design, production-ready dielines, colour proofs and final files — cups, boxes, bags, wraps and labels all following one rule set.</p></div></div></div>
+            <div class="cpf-faq__item" data-faq-item=""><button class="cpf-faq__trigger" data-faq-trigger="" aria-expanded="false"><span class="cpf-faq__question">Do you handle production and print?</span><span class="cpf-faq__icon-wrap"><span class="cpf-faq__icon-plus"></span></span></button><div class="cpf-faq__panel"><div class="cpf-faq__content"><p>Yes. Files are prepared to each supplier's specification and proofs are reviewed before anything goes to press. Merchandise, signage and interiors follow the same system.</p></div></div></div>
+            <div class="cpf-faq__item" data-faq-item=""><button class="cpf-faq__trigger" data-faq-trigger="" aria-expanded="false"><span class="cpf-faq__question">Can you refresh an existing brand instead?</span><span class="cpf-faq__icon-wrap"><span class="cpf-faq__icon-plus"></span></span></button><div class="cpf-faq__panel"><div class="cpf-faq__content"><p>Rebranding is a large part of this archive. Keep the equity that works, rebuild what doesn't, and deliver a system that keeps recognition while moving the brand forward.</p></div></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="tft-ftr-brutalist" id="wp-block-footer">
+  <div class="tft-ftr-brutalist__grid">
+    <div class="tft-ftr-brutalist__block">
+      <div class="tft-ftr-brutalist__block-header">
+        <span class="tft-ftr-brutalist__block-title">01 / NAVIGATE</span>
+        <span class="tft-ftr-brutalist__block-square">&#9632;</span>
+      </div>
+      <div class="tft-ftr-brutalist__links-wrap">
+        <div class="tft-ftr-brutalist__col">
+          <a href="index.html" class="tft-ftr-brutalist__link">Frontpage</a>
+          <a href="about.html" class="tft-ftr-brutalist__link">The GSL</a>
+          <a href="work.html" class="tft-ftr-brutalist__link">Selected Works</a>
+          <a href="work.html" class="tft-ftr-brutalist__link">Archive</a>
+        </div>
+        <div class="tft-ftr-brutalist__col">
+          <a href="work.html" class="tft-ftr-brutalist__link">Capabilities</a>
+          <a href="work.html" class="tft-ftr-brutalist__link">Digital Design</a>
+          <a href="work.html" class="tft-ftr-brutalist__link">Brand Systems</a>
+          <a href="contact.html" class="tft-ftr-brutalist__link">Initiate Contact</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="tft-ftr-brutalist__block">
+      <div class="tft-ftr-brutalist__block-header">
+        <span class="tft-ftr-brutalist__block-title">02 / DIRECTORY</span>
+        <span class="tft-ftr-brutalist__block-square">&#9632;</span>
+      </div>
+      <div class="tft-ftr-brutalist__links-wrap">
+        <div class="tft-ftr-brutalist__col">
+          <a href="mailto:hello@gsl.studio" class="tft-ftr-brutalist__link">hello@gsl.studio</a>
+          <a href="tel:+96550000000" class="tft-ftr-brutalist__link">+965 5000 0000</a>
+          <span class="tft-ftr-brutalist__text" style="margin-top: 1rem;">Kuwait City, Kuwait</span>
+          <span class="tft-ftr-brutalist__text">By appointment only</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tft-ftr-brutalist__block">
+      <div class="tft-ftr-brutalist__block-header">
+        <span class="tft-ftr-brutalist__block-title">03 / NETWORK</span>
+        <span class="tft-ftr-brutalist__block-square">&#9632;</span>
+      </div>
+      <div class="tft-ftr-brutalist__links-wrap">
+        <div class="tft-ftr-brutalist__col">
+          <a href="#" class="tft-ftr-brutalist__link">Instagram</a>
+          <a href="#" class="tft-ftr-brutalist__link">LinkedIn</a>
+          <a href="#" class="tft-ftr-brutalist__link">Behance</a>
+          <a href="#" class="tft-ftr-brutalist__link">Dribbble</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tft-ftr-brutalist__marquee-wrap">
+    <p class="tft-ftr-brutalist__giant-text">GSL.<span>®</span></p>
+  </div>
+
+  <div class="tft-ftr-brutalist__baseline">
+    <div class="tft-ftr-brutalist__copy">©2026 GSL</div>
+    <div class="tft-ftr-brutalist__legal">
+      <a href="#" class="tft-ftr-brutalist__legal-link">TERMS AND CONDITIONS</a>
+      <a href="#" class="tft-ftr-brutalist__legal-link">PRIVACY POLICY</a>
+    </div>
+    <div class="tft-ftr-brutalist__credit-wrap">
+      <div class="tft-ftr-brutalist__credit">WEBSITE BY GSL</div>
+      <button class="tft-ftr-brutalist__btt" id="tft-scroll-top-ultimate" onclick="window.scrollTo({top: 0, behavior: 'smooth'});" aria-label="Back to Top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"></path></svg>
+      </button>
+    </div>
+  </div>
+</footer>
+  </main>
+  
+
+
+
+
+
+
+          <script defer src="assets/js/main.js"></script>
+</body></html>
+
+

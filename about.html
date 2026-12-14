@@ -1,0 +1,768 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — GSL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Inter:wght@300;400;700&amp;family=Roboto+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- FLASH MODAL -->
+  <div id="d3-flash-modal" role="dialog" aria-modal="true" aria-label="Loading">
+    <div class="d3-flash__bar"></div>
+    <div class="d3-flash__logo">GSL<span>+</span></div>
+    <div class="d3-flash__cover"></div>
+  </div>
+
+  <header class="cpf-header" id="site-header">
+    
+    <!-- Top Console Row (Status Bar) -->
+    <div class="cpf-header__console">
+      <div class="cpf-header__console-inner">
+        <div class="cpf-header__status">
+          <span class="cpf-header__dot"></span>
+          <span class="cpf-header__label">INDEPENDENT DESIGN STUDIO</span>
+          
+          <span class="cpf-header__label">STRATEGIC BRANDING &amp; DIGITAL</span>
+        </div>
+        <div class="cpf-header__meta">
+          <span class="cpf-header__label">LOCATION: <span class="val">KUWAIT CITY, KW</span></span>
+          
+          <span class="cpf-header__clock" id="header-clock">--:--:-- GMT</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Navigation Row -->
+    <nav class="cpf-header__main" aria-label="Primary Menu">
+      <div class="cpf-header__nav-inner">
+        
+        <!-- Logo -->
+        <a href="index.html" class="cpf-header__logo" aria-label="GSL Home">
+          GSL<span class="plus">+</span>
+        </a>
+
+        <!-- Menu Links -->
+        <ul class="cpf-header__menu">
+          <li class="cpf-header__item"><a href="index.html" class="cpf-header__link">Home</a></li>
+          <li class="cpf-header__item"><a href="work.html" class="cpf-header__link">Work</a></li>
+          <li class="cpf-header__item"><a href="about.html" class="cpf-header__link">About</a></li>
+          <li class="cpf-header__item"><a href="contact.html" class="cpf-header__link">Contact</a></li>
+        </ul>
+
+        <!-- Console Trigger / Burger -->
+        <button class="cpf-header__burger" id="nav-burger" aria-label="Toggle Menu" aria-expanded="false">
+          <span class="line"></span>
+          <span class="line"></span>
+        </button>
+
+      </div>
+    </nav>
+
+    <!-- Slide-in Right Menu Drawer (EDITORIAL RESTORED) -->
+    <div class="cpf-drawer" id="nav-drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Site navigation">
+      
+      <!-- Close Button -->
+      <button class="cpf-drawer__close" id="nav-close" aria-label="Close navigation menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+              <!-- Brand Hub Section -->
+        <div class="cpf-drawer__top">
+        <span class="cpf-drawer__label">Menu</span>
+        <nav class="cpf-drawer__nav" aria-label="Drawer Navigation">
+          <ul class="cpf-drawer__list">
+            <li class="cpf-drawer__item"><a href="index.html" class="cpf-drawer__link">Home</a></li>
+            <li class="cpf-drawer__item"><a href="work.html" class="cpf-drawer__link">Work</a></li>
+            <li class="cpf-drawer__item"><a href="about.html" class="cpf-drawer__link">About</a></li>
+            <li class="cpf-drawer__item"><a href="contact.html" class="cpf-drawer__link">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- Middle Contact/Socials Section -->
+      <div class="cpf-drawer__mid">
+        <div class="cpf-drawer__contact">
+          <p class="cpf-drawer__tiny-label">Let's Talk</p>
+          <a href="mailto:hello@gsl.studio" class="cpf-drawer__email-wrapper"><span class="cpf-drawer__email">hello@gsl.studio +</span></a>
+          <p class="cpf-drawer__location">
+            <span class="cpf-drawer__city">Kuwait City (KWT)</span>
+            <span class="cpf-drawer__time" id="drawer-clock" aria-live="polite"></span>
+          </p>
+        </div>
+
+        <div class="cpf-drawer__socials">
+          <p class="cpf-drawer__tiny-label">Socials</p>
+          <ul class="cpf-drawer__socials-list">
+            <li><a href="#" class="cpf-drawer__social-link" aria-label="Twitter">X</a></li>
+            <li><a href="#" class="cpf-drawer__social-link" aria-label="Instagram">IG</a></li>
+            <li><a href="#" class="cpf-drawer__social-link" aria-label="Dribbble">DR</a></li>
+            <li><a href="#" class="cpf-drawer__social-link" aria-label="LinkedIn">IN</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom Legal Section -->
+      <div class="cpf-drawer__legal">
+        <div class="cpf-drawer__legal-links">
+          <a href="#" class="cpf-drawer__legal-link">Privacy Policy ↗</a>
+          <a href="#" class="cpf-drawer__legal-link">Terms of Service ↗</a>
+        </div>
+        <span class="cpf-drawer__legal-copy">© 2026 GSL</span>
+      </div>
+
+    </div><!-- /.cpf-drawer -->
+
+    <!-- Overlay backdrop -->
+    <div class="cpf-nav__overlay" id="nav-overlay" aria-hidden="true" data-component="overlay"></div>
+
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    
+    <!-- PHASE 1: ABOUT HERO (CINEMATIC REDESIGN) -->
+    <section class="tft-about-hero" id="wp-block-about-hero">
+      <!-- High-Fidelity Background Texture -->
+      <div class="tft-about-hero__bg">
+        <img src="assets/img/tft-studio-5.jpg" class="tft-about-hero__bg-img" alt="Studio texture" loading="lazy">
+        <div class="tft-about-hero__bg-overlay"></div>
+      </div>
+
+      <div class="tft-about-hero__container">
+        
+        <div class="tft-about-hero__layout">
+          
+          <!-- Left Text Column -->
+          <div class="tft-about-hero__text-col">
+            <div class="tft-about-hero__label">
+              <span class="tft-about-hero__dot"></span> THE GSL
+            </div>
+            <h1 class="tft-about-hero__massive-text">
+              BRAND<br>
+              <span class="tft-about-hero__text-accent">IDENTITY</span><br>
+              SYSTEMS.
+            </h1>
+            <p class="tft-about-hero__subtext">A branding practice built on one belief: a brand is a system. From identity and packaging to interiors and merchandise, every project in this archive was designed to hold together across every surface it touches.</p>
+          </div>
+          
+          <!-- Right Visual Column -->
+          <div class="tft-about-hero__visual-col">
+            <div class="tft-about-hero__image-grid">
+              <img src="assets/img/tft-proj-15.jpg" class="tft-about-hero__img-primary" alt="GSL brand work" loading="lazy">
+              <div class="tft-about-hero__glass-card">
+                <img src="assets/img/insight-3.png" class="tft-about-hero__img-secondary" alt="GSL Strategy" loading="lazy">
+                <div class="tft-about-hero__glass-content">
+                  <strong>GSL HQ</strong>
+                  <span>Brand Systems &amp; Identity</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PHASE 2: THE PERFORMANCE MATRIX (ULTRA-REVAMP) -->
+    <section class="tft-about-matrix" id="wp-block-about-matrix">
+      <div class="tft-about-matrix__grid-bg"></div>
+      
+      <div class="tft-about-matrix__container">
+        
+        <div class="tft-about-matrix__header">
+          <span class="tft-about-matrix__label">ESTABLISHED 2016</span>
+          <h2 class="tft-about-matrix__title">SYSTEM METRICS // TRAJECTORY</h2>
+        </div>
+
+        <div class="tft-about-matrix__main-grid">
+          
+          <!-- Column 1: Kinetic Timeline -->
+          <div class="tft-about-matrix__timeline">
+            <div class="tft-about-matrix__timeline-line"></div>
+            
+            <div class="tft-about-matrix__node">
+              <span class="tft-about-matrix__node-year">01</span>
+              <div class="tft-about-matrix__node-point"></div>
+              <div class="tft-about-matrix__node-info">
+                <h3 class="tft-about-matrix__node-name">DISCOVERY</h3>
+                <p class="tft-about-matrix__node-desc">Brand audit, category mapping, and positioning.</p>
+              </div>
+            </div>
+
+            <div class="tft-about-matrix__node">
+              <span class="tft-about-matrix__node-year">02</span>
+              <div class="tft-about-matrix__node-point"></div>
+              <div class="tft-about-matrix__node-info">
+                <h3 class="tft-about-matrix__node-name">IDENTITY</h3>
+                <p class="tft-about-matrix__node-desc">Logo system, palette, and typographic architecture.</p>
+              </div>
+            </div>
+
+            <div class="tft-about-matrix__node">
+              <span class="tft-about-matrix__node-year">03</span>
+              <div class="tft-about-matrix__node-point"></div>
+              <div class="tft-about-matrix__node-info">
+                <h3 class="tft-about-matrix__node-name">SYSTEM</h3>
+                <p class="tft-about-matrix__node-desc">Packaging, merchandise, and interior applications.</p>
+              </div>
+            </div>
+
+            <div class="tft-about-matrix__node is-current">
+              <span class="tft-about-matrix__node-year">04</span>
+              <div class="tft-about-matrix__node-point"></div>
+              <div class="tft-about-matrix__node-info">
+                <h3 class="tft-about-matrix__node-name">DELIVERY</h3>
+                <p class="tft-about-matrix__node-desc">Guidelines, source files, and launch-ready assets.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2: HUD Stats -->
+          <div class="tft-about-matrix__stats">
+            <div class="tft-about-matrix__stat-row">
+              <div class="tft-about-matrix__stat-box">
+                <div class="tft-about-matrix__stat-val">34</div>
+                <div class="tft-about-matrix__stat-lab">BRANDS DELIVERED</div>
+                <div class="tft-about-matrix__stat-bar"><div class="tft-about-matrix__stat-progress" style="width: 85%;"></div></div>
+              </div>
+              <div class="tft-about-matrix__stat-box">
+                <div class="tft-about-matrix__stat-val">10</div>
+                <div class="tft-about-matrix__stat-lab">SECTORS COVERED</div>
+                <div class="tft-about-matrix__stat-bar"><div class="tft-about-matrix__stat-progress" style="width: 95%;"></div></div>
+              </div>
+            </div>
+            <div class="tft-about-matrix__stat-row">
+              <div class="tft-about-matrix__stat-box">
+                <div class="tft-about-matrix__stat-val">478</div>
+                <div class="tft-about-matrix__stat-lab">SOURCE FILES ARCHIVED</div>
+                <div class="tft-about-matrix__stat-bar"><div class="tft-about-matrix__stat-progress" style="width: 99%;"></div></div>
+              </div>
+              <div class="tft-about-matrix__stat-box">
+                <div class="tft-about-matrix__stat-val">6</div>
+                <div class="tft-about-matrix__stat-lab">CORE DISCIPLINES</div>
+                <div class="tft-about-matrix__stat-bar"><div class="tft-about-matrix__stat-progress" style="width: 70%;"></div></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PHASE 3: STRATEGIC FOUNDATION (HORIZONTAL STYLE) -->
+    <section class="tft-about-strat-refined" id="wp-block-about-strat-refined">
+      <div class="tft-about-strat-refined__container">
+        
+        <div class="tft-about-strat-refined__header">
+          <span class="tft-about-strat-refined__tag">■ STRATEGY</span>
+          <h2 class="tft-about-strat-refined__title">What drives us today,<br>and what inspires us for tomorrow</h2>
+        </div>
+
+        <div class="tft-about-strat-refined__grid">
+          <!-- Left: Media -->
+          <div class="tft-about-strat-refined__media">
+            <div class="tft-about-strat-refined__img is-active" id="tft-refined-img-mission">
+              <img src="assets/img/proj-lumina.png" alt="Mission" loading="lazy">
+            </div>
+            <div class="tft-about-strat-refined__img" id="tft-refined-img-vision">
+              <img src="assets/img/proj-architype.png" alt="Vision" loading="lazy">
+            </div>
+          </div>
+
+          <!-- Right: Content -->
+          <div class="tft-about-strat-refined__content">
+            <div class="tft-about-strat-refined__tabs">
+              <button class="tft-about-strat-refined__tab-btn is-active" data-target="tft-refined-mission" data-media="tft-refined-img-mission">Mission</button>
+              <button class="tft-about-strat-refined__tab-btn" data-target="tft-refined-vision" data-media="tft-refined-img-vision">Vision</button>
+            </div>
+            <div class="tft-about-strat-refined__panels">
+              <div class="tft-about-strat-refined__panel is-active" id="tft-refined-mission">
+                <h3 class="tft-about-strat-refined__panel-title">Our Mission</h3>
+                <ul class="tft-about-strat-refined__list">
+                  <li>Give every brand one <strong>system it can be run by</strong>.</li>
+                  <li>Cut through trend noise with rules the client team can actually operate.</li>
+                  <li>Blend category strategy with hands-on production, from the first mark to the final press check.</li>
+                </ul>
+              </div>
+              <div class="tft-about-strat-refined__panel" id="tft-refined-vision" hidden="">
+                <h3 class="tft-about-strat-refined__panel-title">Our Vision</h3>
+                <ul class="tft-about-strat-refined__list">
+                  <li>To build brand systems that still look deliberate a decade after launch.</li>
+                  <li>Treating packaging, print and interiors as one continuous identity.</li>
+                  <li>Leaving every client with files, guidelines and rules they can run without us.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PHASE 4: THE ARCHITECTURAL CORE (ULTRA-REVAMP) -->
+    <section class="tft-about-core" id="wp-block-about-core">
+      <div class="tft-about-core__bg">
+        <div class="tft-about-core__bg-img is-active" id="tft-core-bg-1">
+          <img src="assets/img/proj-lumina.png" alt="Mission" loading="lazy">
+        </div>
+        <div class="tft-about-core__bg-img" id="tft-core-bg-2">
+          <img src="assets/img/proj-architype.png" alt="Vision" loading="lazy">
+        </div>
+        <div class="tft-about-core__bg-img" id="tft-core-bg-3">
+          <img src="assets/img/proj-aura.png" alt="Values" loading="lazy">
+        </div>
+        <div class="tft-about-core__bg-img" id="tft-core-bg-4">
+          <img src="assets/img/team-lauren.png" alt="Legacy" loading="lazy">
+        </div>
+        <div class="tft-about-core__overlay"></div>
+      </div>
+
+      <div class="tft-about-core__container">
+        
+        <div class="tft-about-core__layout">
+          
+          <!-- Unique Asymmetrical Nav -->
+          <div class="tft-about-core__nav">
+            <div class="tft-about-core__nav-group">
+              <button class="tft-about-core__btn is-active" data-target="tft-core-mission" data-bg="tft-core-bg-1" data-img="tft-core-img-1">
+                <span class="tft-about-core__btn-num">01</span>
+                <span class="tft-about-core__btn-text">MISSION</span>
+              </button>
+              <button class="tft-about-core__btn" data-target="tft-core-vision" data-bg="tft-core-bg-2" data-img="tft-core-img-2">
+                <span class="tft-about-core__btn-num">02</span>
+                <span class="tft-about-core__btn-text">VISION</span>
+              </button>
+              <button class="tft-about-core__btn" data-target="tft-core-values" data-bg="tft-core-bg-3" data-img="tft-core-img-3">
+                <span class="tft-about-core__btn-num">03</span>
+                <span class="tft-about-core__btn-text">VALUES</span>
+              </button>
+              <button class="tft-about-core__btn" data-target="tft-core-legacy" data-bg="tft-core-bg-4" data-img="tft-core-img-4">
+                <span class="tft-about-core__btn-num">04</span>
+                <span class="tft-about-core__btn-text">LEGACY</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Floating Architectural Panel -->
+          <div class="tft-about-core__panel-wrap">
+            <div class="tft-about-core__panel is-active" id="tft-core-mission">
+              <span class="tft-about-core__tag">// THE OBJECTIVE</span>
+              <h3 class="tft-about-core__title">Brand Systems</h3>
+              <p class="tft-about-core__desc">We build identities that survive outside the screen — on a cup, a bag, a menu, a wall. No decoration without a rule behind it, no asset that only works in one place.</p>
+              <ul class="tft-about-core__list">
+                <li>One rule set across every surface.</li>
+                <li>Files prepared for real production.</li>
+                <li>Guidelines the client team can actually use.</li>
+              </ul>
+            </div>
+
+            <div class="tft-about-core__panel" id="tft-core-vision" hidden="">
+              <span class="tft-about-core__tag">// THE FUTURE</span>
+              <h3 class="tft-about-core__title">Long-Term Equity</h3>
+              <p class="tft-about-core__desc">A portfolio where every brand still looks deliberate ten years later, because the system — not the trend — was the deliverable.</p>
+              <ul class="tft-about-core__list">
+                <li>Identities built to expand into new categories.</li>
+                <li>Packaging, print and interiors that feel like one brand.</li>
+                <li>Keep every craft decision deliberate, and written down.</li>
+              </ul>
+            </div>
+
+            <div class="tft-about-core__panel" id="tft-core-values" hidden="">
+              <span class="tft-about-core__tag">// THE CORE</span>
+              <h3 class="tft-about-core__title">Absolute Rigor</h3>
+              <p class="tft-about-core__desc">Transparency and precision are our only metrics. We don't compromise. Every mark is justified, every proof is checked, and every client team gets the same standard of care.</p>
+              <ul class="tft-about-core__list">
+                <li>Zero-tolerance for assets that only work in one place.</li>
+                <li>Radical transparency in all communications.</li>
+                <li>Unwavering commitment to aesthetic perfection.</li>
+              </ul>
+            </div>
+
+            <div class="tft-about-core__panel" id="tft-core-legacy" hidden="">
+              <span class="tft-about-core__tag">// THE IMPACT</span>
+              <h3 class="tft-about-core__title">Brand Consistency</h3>
+              <p class="tft-about-core__desc">The archive is the proof: 34 brands built to one standard. Each still reads correctly across packaging, print, interior and social, because it was designed as a system rather than a logo.</p>
+              <ul class="tft-about-core__list">
+                <li>Every asset traced back to one rule set.</li>
+                <li>Recognition that survives new categories.</li>
+                <li>Files and guidelines the team can run with.</li>
+              </ul>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PHASE 4: FOUNDER & ACRONYM -->
+    <section class="tft-about-founder" id="wp-block-about-founder">
+      <div class="tft-about-founder__container">
+        
+        <div class="tft-about-founder__grid">
+          <!-- Left Media + Quote -->
+          <div class="tft-about-founder__media-wrapper">
+            <img src="assets/img/tft-studio-1.jpg" alt="GSL Founder" class="tft-about-founder__img" loading="lazy">
+            <blockquote class="tft-about-founder__quote">
+              "A logo is the easy part. The work is making it survive a cup, a bag, a shopfront and a menu without losing itself."
+              <cite class="tft-about-founder__cite">— GSL, Founder</cite>
+            </blockquote>
+          </div>
+
+          <!-- Right E.L.I.T.E. Acronym -->
+          <div class="tft-about-founder__acronyms">
+            <h3 class="tft-about-founder__acronym-heading">OUR PROCESS</h3>
+            <ul class="tft-about-founder__list">
+              <li class="tft-about-founder__item">
+                <span class="tft-about-founder__letter">E</span>
+                <div class="tft-about-founder__text-box">
+                  <strong>DISCOVERY</strong>
+                  <p>Audit, category mapping and positioning before a single mark is drawn.</p>
+                </div>
+              </li>
+              <li class="tft-about-founder__item">
+                <span class="tft-about-founder__letter">L</span>
+                <div class="tft-about-founder__text-box">
+                  <strong>IDENTITY</strong>
+                  <p>Mark, palette and typography built as one flexible system.</p>
+                </div>
+              </li>
+              <li class="tft-about-founder__item">
+                <span class="tft-about-founder__letter">I</span>
+                <div class="tft-about-founder__text-box">
+                  <strong>APPLICATION</strong>
+                  <p>Packaging, print, merchandise and interiors carrying the same rules.</p>
+                </div>
+              </li>
+              <li class="tft-about-founder__item">
+                <span class="tft-about-founder__letter">T</span>
+                <div class="tft-about-founder__text-box">
+                  <strong>PRODUCTION</strong>
+                  <p>Dielines, proofs and supplier-ready files, checked before press.</p>
+                </div>
+              </li>
+              <li class="tft-about-founder__item">
+                <span class="tft-about-founder__letter">E</span>
+                <div class="tft-about-founder__text-box">
+                  <strong>DELIVERY</strong>
+                  <p>Guidelines, source files and a launch kit the team can operate.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PHASE 5: THE TEAM -->
+    <section class="tft-about-team" id="wp-block-about-team">
+      <div class="tft-about-team__container">
+        
+        <div class="tft-about-team__header">
+          <h2 class="tft-about-team__title">The Disciplines</h2>
+          <p class="tft-about-team__desc">Four disciplines, one system of working — strategy, identity, packaging and art direction.</p>
+        </div>
+
+        <!-- Massive Accordion -->
+        <div class="tft-about-team__accordion-premium">
+          <details class="tft-about-team__details-premium" name="team-roles" open="">
+            <summary class="tft-about-team__summary-premium">
+              <span class="tft-about-team__summary-num">01</span>
+              <span class="tft-about-team__summary-title">DESIGN</span>
+              <span class="tft-about-team__icon-premium"></span>
+            </summary>
+            <div class="tft-about-team__content-premium">
+              <p>Identity, packaging and art direction built as one system &mdash; marks, palettes and typography that carry from a cup to a shopfront.</p>
+            </div>
+          </details>
+
+          <details class="tft-about-team__details-premium" name="team-roles">
+            <summary class="tft-about-team__summary-premium">
+              <span class="tft-about-team__summary-num">02</span>
+              <span class="tft-about-team__summary-title">PRODUCTION</span>
+              <span class="tft-about-team__icon-premium"></span>
+            </summary>
+            <div class="tft-about-team__content-premium">
+              <p>Dielines, proofs and supplier-ready files for packaging, print, signage and merchandise &mdash; checked before anything goes to press.</p>
+            </div>
+          </details>
+
+          <details class="tft-about-team__details-premium" name="team-roles">
+            <summary class="tft-about-team__summary-premium">
+              <span class="tft-about-team__summary-num">03</span>
+              <span class="tft-about-team__summary-title">STRATEGY</span>
+              <span class="tft-about-team__icon-premium"></span>
+            </summary>
+            <div class="tft-about-team__content-premium">
+              <p>Category audits and positioning that decide what the identity has to do before a single mark is drawn.</p>
+            </div>
+          </details>
+        </div>
+
+        <!-- 4-Column Photo Grid -->
+        <div class="tft-about-team__grid">
+          <!-- Person 1 -->
+          <div class="tft-about-team__card">
+            <div class="tft-about-team__photo-wrapper">
+              <img src="assets/img/team-michael.png" alt="Team Member" class="tft-about-team__photo" loading="lazy">
+            </div>
+            <div class="tft-about-team__info">
+              <h3 class="tft-about-team__name">IDENTITY</h3>
+              <span class="tft-about-team__role">DISCIPLINE</span>
+              <div class="tft-about-team__socials">
+                <a href="#" aria-label="LinkedIn" class="tft-about-team__social-link">IN</a>
+                <a href="#" aria-label="Twitter" class="tft-about-team__social-link">X</a>
+                <a href="#" aria-label="Dribbble" class="tft-about-team__social-link">DR</a>
+              </div>
+            </div>
+          </div>
+          <!-- Person 2 -->
+          <div class="tft-about-team__card">
+            <div class="tft-about-team__photo-wrapper">
+              <img src="assets/img/team-sarah.png" alt="Team Member" class="tft-about-team__photo" loading="lazy">
+            </div>
+            <div class="tft-about-team__info">
+              <h3 class="tft-about-team__name">PACKAGING</h3>
+              <span class="tft-about-team__role">DISCIPLINE</span>
+              <div class="tft-about-team__socials">
+                <a href="#" aria-label="LinkedIn" class="tft-about-team__social-link">IN</a>
+                <a href="#" aria-label="Twitter" class="tft-about-team__social-link">X</a>
+                <a href="#" aria-label="Dribbble" class="tft-about-team__social-link">DR</a>
+              </div>
+            </div>
+          </div>
+          <!-- Person 3 -->
+          <div class="tft-about-team__card">
+            <div class="tft-about-team__photo-wrapper">
+              <img src="assets/img/team-chris.png" alt="Team Member" class="tft-about-team__photo" loading="lazy">
+            </div>
+            <div class="tft-about-team__info">
+              <h3 class="tft-about-team__name">STRATEGY</h3>
+              <span class="tft-about-team__role">DISCIPLINE</span>
+              <div class="tft-about-team__socials">
+                <a href="#" aria-label="LinkedIn" class="tft-about-team__social-link">IN</a>
+                <a href="#" aria-label="Twitter" class="tft-about-team__social-link">X</a>
+                <a href="#" aria-label="Dribbble" class="tft-about-team__social-link">DR</a>
+              </div>
+            </div>
+          </div>
+          <!-- Person 4 -->
+          <div class="tft-about-team__card">
+            <div class="tft-about-team__photo-wrapper">
+              <img src="assets/img/team-lauren.png" alt="Team Member" class="tft-about-team__photo" loading="lazy">
+            </div>
+            <div class="tft-about-team__info">
+              <h3 class="tft-about-team__name">ART DIRECTION</h3>
+              <span class="tft-about-team__role">DISCIPLINE</span>
+              <div class="tft-about-team__socials">
+                <a href="#" aria-label="LinkedIn" class="tft-about-team__social-link">IN</a>
+                <a href="#" aria-label="Twitter" class="tft-about-team__social-link">X</a>
+                <a href="#" aria-label="Dribbble" class="tft-about-team__social-link">DR</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PHASE 7: PARTNERS MARQUEE -->
+    <section class="tft-about-partners" id="wp-block-about-partners">
+      <div class="tft-about-partners__container">
+        <h3 class="tft-about-partners__heading">SELECTED CLIENT ROSTER</h3>
+        <div class="tft-about-partners__marquee">
+          <div class="tft-about-partners__marquee-track">
+            <!-- Set 1 -->
+            <img src="assets/img/logo1.png" alt="Partner Vanguard" class="tft-about-partners__logo-img" loading="lazy">
+            <img src="assets/img/logo2.png" alt="Partner Palantir" class="tft-about-partners__logo-img" loading="lazy">
+            <img src="assets/img/logo3.png" alt="Partner LVMH" class="tft-about-partners__logo-img" loading="lazy">
+            <img src="assets/img/logo4.png" alt="Partner Tencent" class="tft-about-partners__logo-img" loading="lazy">
+            <img src="assets/img/logo5.png" alt="Partner Rivian" class="tft-about-partners__logo-img" loading="lazy">
+            <img src="assets/img/logo1.png" alt="Partner Sequoia" class="tft-about-partners__logo-img" loading="lazy">
+            <!-- Set 2 (for infinite loop) -->
+            <img src="assets/img/logo1.png" alt="Partner Vanguard" class="tft-about-partners__logo-img" loading="lazy">
+            <img src="assets/img/logo2.png" alt="Partner Palantir" class="tft-about-partners__logo-img" loading="lazy">
+            <img src="assets/img/logo3.png" alt="Partner LVMH" class="tft-about-partners__logo-img" loading="lazy">
+            <img src="assets/img/logo4.png" alt="Partner Tencent" class="tft-about-partners__logo-img" loading="lazy">
+            <img src="assets/img/logo5.png" alt="Partner Rivian" class="tft-about-partners__logo-img" loading="lazy">
+            <img src="assets/img/logo1.png" alt="Partner Sequoia" class="tft-about-partners__logo-img" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PHASE 8: TECHNICAL CAPABILITIES REDESIGN -->
+    <section class="tft-about-stack" id="wp-block-about-stack">
+      <div class="tft-about-stack__container">
+        
+        <div class="tft-about-stack__header-premium">
+          <h2 class="tft-about-stack__heading-premium">The Craft</h2>
+          <p class="tft-about-stack__desc-premium">Every project moves through the same three stages: build the identity, produce it for the real world, then art direct the launch so it lands with weight.</p>
+        </div>
+
+        <div class="tft-about-stack__grid-premium">
+          
+          <div class="tft-about-stack__card-premium">
+            <h3 class="tft-about-stack__card-title"><span>01.</span> IDENTITY CRAFT</h3>
+            <ul class="tft-about-stack__card-list">
+                <li>Logo systems</li>
+                <li>Monograms &amp; marks</li>
+                <li>Colour &amp; typography</li>
+                <li>Brand guidelines</li>
+              </ul>
+          </div>
+          
+          <div class="tft-about-stack__card-premium">
+            <h3 class="tft-about-stack__card-title"><span>02.</span> PRODUCTION</h3>
+            <ul class="tft-about-stack__card-list">
+                <li>Packaging artwork</li>
+                <li>Print &amp; collateral</li>
+                <li>Merchandise</li>
+                <li>Signage &amp; interiors</li>
+              </ul>
+          </div>
+          
+          <div class="tft-about-stack__card-premium">
+            <h3 class="tft-about-stack__card-title"><span>03.</span> ART DIRECTION</h3>
+            <ul class="tft-about-stack__card-list">
+                <li>Photography direction</li>
+                <li>Illustration</li>
+                <li>Campaign art</li>
+                <li>Launch assets</li>
+              </ul>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PHASE 9: PRESS & ACCOLADES REDESIGN -->
+    <section class="tft-about-press" id="wp-block-about-press">
+      <div class="tft-about-press__container">
+        <h3 class="tft-about-press__heading-premium">SELECTED CLIENTS</h3>
+        
+        <ul class="tft-about-press__list-premium">
+          <li class="tft-about-press__item-premium">
+            <span class="tft-about-press__year-premium">01</span>
+            <span class="tft-about-press__award-premium">Burger King</span>
+            <span class="tft-about-press__org-premium">FOOD &amp; BEVERAGE</span>
+          </li>
+          <li class="tft-about-press__item-premium">
+            <span class="tft-about-press__year-premium">02</span>
+            <span class="tft-about-press__award-premium">MOD</span>
+            <span class="tft-about-press__org-premium">HOSPITALITY</span>
+          </li>
+          <li class="tft-about-press__item-premium">
+            <span class="tft-about-press__year-premium">03</span>
+            <span class="tft-about-press__award-premium">Arcan</span>
+            <span class="tft-about-press__org-premium">REAL ESTATE</span>
+          </li>
+          <li class="tft-about-press__item-premium">
+            <span class="tft-about-press__year-premium">04</span>
+            <span class="tft-about-press__award-premium">Goi</span>
+            <span class="tft-about-press__org-premium">RETAIL</span>
+          </li>
+        </ul>
+
+      </div>
+    </section>
+
+    <!-- =============================================
+         SECTION: GSL Footer
+         ============================================= -->
+    <!-- =============================================
+         SECTION: GSL Footer (Footer)
+         ============================================= -->
+    <footer class="tft-ftr-brutalist" id="wp-block-footer">
+  <div class="tft-ftr-brutalist__grid">
+    <div class="tft-ftr-brutalist__block">
+      <div class="tft-ftr-brutalist__block-header">
+        <span class="tft-ftr-brutalist__block-title">01 / NAVIGATE</span>
+        <span class="tft-ftr-brutalist__block-square">&#9632;</span>
+      </div>
+      <div class="tft-ftr-brutalist__links-wrap">
+        <div class="tft-ftr-brutalist__col">
+          <a href="index.html" class="tft-ftr-brutalist__link">Frontpage</a>
+          <a href="about.html" class="tft-ftr-brutalist__link">The GSL</a>
+          <a href="work.html" class="tft-ftr-brutalist__link">Selected Works</a>
+          <a href="work.html" class="tft-ftr-brutalist__link">Archive</a>
+        </div>
+        <div class="tft-ftr-brutalist__col">
+          <a href="about.html" class="tft-ftr-brutalist__link">Capabilities</a>
+          <a href="work.html" class="tft-ftr-brutalist__link">Digital Design</a>
+          <a href="work.html" class="tft-ftr-brutalist__link">Brand Systems</a>
+          <a href="contact.html" class="tft-ftr-brutalist__link">Initiate Contact</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="tft-ftr-brutalist__block">
+      <div class="tft-ftr-brutalist__block-header">
+        <span class="tft-ftr-brutalist__block-title">02 / DIRECTORY</span>
+        <span class="tft-ftr-brutalist__block-square">&#9632;</span>
+      </div>
+      <div class="tft-ftr-brutalist__links-wrap">
+        <div class="tft-ftr-brutalist__col">
+          <a href="mailto:hello@gsl.studio" class="tft-ftr-brutalist__link">hello@gsl.studio</a>
+          <a href="tel:+96550000000" class="tft-ftr-brutalist__link">+965 5000 0000</a>
+          <span class="tft-ftr-brutalist__text" style="margin-top: 1rem;">Kuwait City, Kuwait</span>
+          <span class="tft-ftr-brutalist__text">By appointment only</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tft-ftr-brutalist__block">
+      <div class="tft-ftr-brutalist__block-header">
+        <span class="tft-ftr-brutalist__block-title">03 / NETWORK</span>
+        <span class="tft-ftr-brutalist__block-square">&#9632;</span>
+      </div>
+      <div class="tft-ftr-brutalist__links-wrap">
+        <div class="tft-ftr-brutalist__col">
+          <a href="#" class="tft-ftr-brutalist__link">Instagram</a>
+          <a href="#" class="tft-ftr-brutalist__link">LinkedIn</a>
+          <a href="#" class="tft-ftr-brutalist__link">Behance</a>
+          <a href="#" class="tft-ftr-brutalist__link">Dribbble</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tft-ftr-brutalist__marquee-wrap">
+    <p class="tft-ftr-brutalist__giant-text">GSL.<span>®</span></p>
+  </div>
+
+  <div class="tft-ftr-brutalist__baseline">
+    <div class="tft-ftr-brutalist__copy">©2026 GSL</div>
+    <div class="tft-ftr-brutalist__legal">
+      <a href="#" class="tft-ftr-brutalist__legal-link">TERMS AND CONDITIONS</a>
+      <a href="#" class="tft-ftr-brutalist__legal-link">PRIVACY POLICY</a>
+    </div>
+    <div class="tft-ftr-brutalist__credit-wrap">
+      <div class="tft-ftr-brutalist__credit">WEBSITE BY GSL</div>
+      <button class="tft-ftr-brutalist__btt" id="tft-scroll-top-ultimate" onclick="window.scrollTo({top: 0, behavior: 'smooth'});" aria-label="Back to Top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"></path></svg>
+      </button>
+    </div>
+  </div>
+</footer>
+
+  </main>
+  
+
+
+
+
+
+          <script defer src="assets/js/main.js"></script>
+</body></html>
+
+

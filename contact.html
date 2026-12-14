@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — GSL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- FLASH MODAL -->
+  <div id="d3-flash-modal" role="dialog" aria-modal="true" aria-label="Loading">
+    <div class="d3-flash__bar"></div>
+    <div class="d3-flash__logo">GSL<span>+</span></div>
+    <div class="d3-flash__cover"></div>
+  </div>
+
+  <header class="cpf-header" id="site-header">
+    
+    <!-- Top Console Row (Status Bar) -->
+    <div class="cpf-header__console">
+      <div class="cpf-header__console-inner">
+        <div class="cpf-header__status">
+          <span class="cpf-header__dot"></span>
+          <span class="cpf-header__label">INDEPENDENT DESIGN STUDIO</span>
+          
+          <span class="cpf-header__label">STRATEGIC BRANDING & DIGITAL</span>
+        </div>
+        <div class="cpf-header__meta">
+          <span class="cpf-header__label">LOCATION: <span class="val">KUWAIT CITY, KW</span></span>
+          
+          <span class="cpf-header__clock" id="header-clock">--:--:-- GMT</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Navigation Row -->
+    <nav class="cpf-header__main" aria-label="Primary Menu">
+      <div class="cpf-header__nav-inner">
+        
+        <!-- Logo -->
+        <a href="index.html" class="cpf-header__logo" aria-label="GSL Home">
+          GSL<span class="plus">+</span>
+        </a>
+
+        <!-- Menu Links -->
+        <ul class="cpf-header__menu">
+          <li class="cpf-header__item"><a href="index.html" class="cpf-header__link">Home</a></li>
+          <li class="cpf-header__item"><a href="work.html" class="cpf-header__link">Work</a></li>
+          <li class="cpf-header__item"><a href="about.html" class="cpf-header__link">About</a></li>
+          <li class="cpf-header__item"><a href="contact.html" class="cpf-header__link">Contact</a></li>
+        </ul>
+
+        <!-- Console Trigger / Burger -->
+        <button class="cpf-header__burger" id="nav-burger" aria-label="Toggle Menu" aria-expanded="false">
+          <span class="line"></span>
+          <span class="line"></span>
+        </button>
+
+      </div>
+    </nav>
+
+    <!-- Slide-in Right Menu Drawer (EDITORIAL RESTORED) -->
+    <div class="cpf-drawer" id="nav-drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Site navigation">
+      
+      <!-- Close Button -->
+      <button class="cpf-drawer__close" id="nav-close" aria-label="Close navigation menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+              <!-- Brand Hub Section -->
+        <div class="cpf-drawer__top">
+        <span class="cpf-drawer__label">Menu</span>
+        <nav class="cpf-drawer__nav" aria-label="Drawer Navigation">
+          <ul class="cpf-drawer__list">
+            <li class="cpf-drawer__item"><a href="index.html" class="cpf-drawer__link">Home</a></li>
+            <li class="cpf-drawer__item"><a href="work.html" class="cpf-drawer__link">Work</a></li>
+            <li class="cpf-drawer__item"><a href="about.html" class="cpf-drawer__link">About</a></li>
+            <li class="cpf-drawer__item"><a href="contact.html" class="cpf-drawer__link">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- Middle Contact/Socials Section -->
+      <div class="cpf-drawer__mid">
+        <div class="cpf-drawer__contact">
+          <p class="cpf-drawer__tiny-label">Let's Talk</p>
+          <a href="mailto:hello@gsl.studio" class="cpf-drawer__email-wrapper"><span class="cpf-drawer__email">hello@gsl.studio +</span></a>
+          <p class="cpf-drawer__location">
+            <span class="cpf-drawer__city">Kuwait City (KWT)</span>
+            <span class="cpf-drawer__time" id="drawer-clock" aria-live="polite"></span>
+          </p>
+        </div>
+
+        <div class="cpf-drawer__socials">
+          <p class="cpf-drawer__tiny-label">Socials</p>
+          <ul class="cpf-drawer__socials-list">
+            <li><a href="#" class="cpf-drawer__social-link" aria-label="Twitter">X</a></li>
+            <li><a href="#" class="cpf-drawer__social-link" aria-label="Instagram">IG</a></li>
+            <li><a href="#" class="cpf-drawer__social-link" aria-label="Dribbble">DR</a></li>
+            <li><a href="#" class="cpf-drawer__social-link" aria-label="LinkedIn">IN</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom Legal Section -->
+      <div class="cpf-drawer__legal">
+        <div class="cpf-drawer__legal-links">
+          <a href="#" class="cpf-drawer__legal-link">Privacy Policy &#8599;</a>
+          <a href="#" class="cpf-drawer__legal-link">Terms of Service &#8599;</a>
+        </div>
+        <span class="cpf-drawer__legal-copy">&copy; 2026 GSL</span>
+      </div>
+
+    </div><!-- /.cpf-drawer -->
+
+    <!-- Overlay backdrop -->
+    <div class="cpf-nav__overlay" id="nav-overlay" aria-hidden="true" data-component="overlay"></div>
+
+  </header>
+
+  <main id="main-content">
+
+    <!-- CONTACT HERO SECTION -->
+    <section class="tft-contact-hero" id="wp-block-contact-hero">
+      <div class="tft-contact-hero__container">
+        <div class="tft-contact-hero__layout">
+          
+          <div class="tft-contact-hero__left">
+            <span class="tft-contact-hero__label">Get in touch</span>
+            <div class="tft-contact-hero__profile">
+              <img src="assets/img/tft-blog-1.jpg" alt="Director" class="tft-contact-hero__avatar" loading="lazy">
+              <div class="tft-contact-hero__profile-info">
+                <span class="name">GSL</span>
+                <span class="role">FOUNDER</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="tft-contact-hero__right">
+            <h1 class="tft-contact-hero__title">
+              Let&rsquo;s <span class="italic">design</span><br>
+              incredible work together.
+            </h1>
+            <div class="tft-contact-hero__quote">
+              <span class="quote-mark">“</span>
+              <p>We're always open to new collaborations and would love to hear about your projects. Please reach out through any of the channels below if you're interested in working together.</p>
+            </div>
+            
+            <div class="tft-contact-hero__details">
+              <div class="tft-contact-hero__detail-item">
+                <span class="label">Contact</span>
+                <a href="mailto:hello@gsl.studio" class="value">hello@gsl.studio</a>
+              </div>
+              <div class="tft-contact-hero__detail-item">
+                <span class="label">Address</span>
+                <p class="value">Kuwait City, Kuwait — by appointment</p>
+              </div>
+              <div class="tft-contact-hero__detail-item">
+                <span class="label">Office Hours</span>
+                <p class="value">Monday — Friday 9:00 AM — 5:00 PM</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT FORM SECTION (SOVEREIGN V2) -->
+    <section class="tft-contact-v2" id="wp-block-contact-v2">
+      <div class="tft-contact-v2__container">
+        
+        <div class="tft-contact-v2__header">
+          <div class="tft-contact-v2__title-wrap">
+            <span class="tft-contact-v2__tag">// INITIATE PROTOCOL</span>
+            <h2 class="tft-contact-v2__title">Tell us about<br>your <span class="accent">objective.</span></h2>
+          </div>
+          <div class="tft-contact-v2__meta">
+            <p>We only accept 4 new partners per quarter to ensure absolute quality. Currently: <strong>2 Slots Remaining</strong>.</p>
+          </div>
+        </div>
+
+        <div class="tft-contact-v2__layout">
+          
+          <!-- Phase 1: Inquiry Selection -->
+          <div class="tft-contact-v2__selection">
+            <h3 class="tft-contact-v2__label">01. Service Path</h3>
+            <div class="tft-contact-v2__tag-grid">
+              <label class="tft-contact-v2__tag-item">
+                <input type="checkbox" name="service" value="branding" checked>
+                <span>Brand Identity</span>
+              </label>
+              <label class="tft-contact-v2__tag-item">
+                <input type="checkbox" name="service" value="architecture">
+                <span>Packaging &amp; Merch</span>
+              </label>
+              <label class="tft-contact-v2__tag-item">
+                <input type="checkbox" name="service" value="strategy">
+                <span>Art Direction</span>
+              </label>
+              <label class="tft-contact-v2__tag-item">
+                <input type="checkbox" name="service" value="ecosystem">
+                <span>Interior Branding</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Phase 2: Intelligence Gathering -->
+          <form action="#" class="tft-contact-v2__form">
+            <div class="tft-contact-v2__grid">
+              
+              <div class="tft-contact-v2__field">
+                <label for="v2-name">Your Identity</label>
+                <input type="text" id="v2-name" name="name" placeholder="Full Name" required>
+                <span class="tft-contact-v2__line"></span>
+              </div>
+
+              <div class="tft-contact-v2__field">
+                <label for="v2-email">Digital Address</label>
+                <input type="email" id="v2-email" name="email" placeholder="email@company.com" required>
+                <span class="tft-contact-v2__line"></span>
+              </div>
+
+              <div class="tft-contact-v2__field">
+                <label for="v2-company">Organization</label>
+                <input type="text" id="v2-company" name="company" placeholder="Company Name">
+                <span class="tft-contact-v2__line"></span>
+              </div>
+
+              <div class="tft-contact-v2__field">
+                <label for="v2-timeline">Estimated Timeline</label>
+                <select id="v2-timeline" name="timeline">
+                  <option value="immediate">Immediate Launch</option>
+                  <option value="1-3-months">1-3 Months</option>
+                  <option value="3-6-months">3-6 Months</option>
+                  <option value="undecided">Exploration Phase</option>
+                </select>
+                <span class="tft-contact-v2__line"></span>
+              </div>
+
+              <div class="tft-contact-v2__field full">
+                <label for="v2-message">Mission Briefing</label>
+                <textarea id="v2-message" name="message" placeholder="Describe your project goals, challenges, and vision..." rows="4"></textarea>
+                <span class="tft-contact-v2__line"></span>
+              </div>
+
+            </div>
+
+            <div class="tft-contact-v2__budget-wrap">
+              <h3 class="tft-contact-v2__label">02. Investment Bracket</h3>
+              <div class="tft-contact-v2__budget-grid">
+                <label class="tft-contact-v2__budget-card" for="budget-10-25k">
+                  <input type="radio" id="budget-10-25k" name="budget" value="10-25k" checked>
+                  <span class="price">$10K - $25K</span>
+                  <span class="desc">Identity Sprint</span>
+                </label>
+                <label class="tft-contact-v2__budget-card" for="budget-25-50k">
+                  <input type="radio" id="budget-25-50k" name="budget" value="25-50k">
+                  <span class="price">$25K - $50K</span>
+                  <span class="desc">System Build</span>
+                </label>
+                <label class="tft-contact-v2__budget-card" for="budget-50k">
+                  <input type="radio" id="budget-50k" name="budget" value="50k+">
+                  <span class="price">$50K+</span>
+                  <span class="desc">Full Rollout</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="tft-contact-v2__footer">
+              <div class="tft-contact-v2__consent">
+                <label class="custom-check">
+                  <input type="checkbox" checked>
+                  <span class="checkmark"></span>
+                  <span class="text">I consent to the processing of my data for the purpose of this inquiry.</span>
+                </label>
+              </div>
+              <button type="submit" class="tft-contact-v2__submit">
+                <span class="btn-text">SUBMIT INQUIRY</span>
+                <span class="btn-arrow">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                  </svg>
+                </span>
+              </button>
+            </div>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PARTNERS MARQUEE -->
+    <section class="tft-contact-partners" aria-label="Contact Partners" id="wp-block-contact-partners">
+      <div class="tft-contact-partners__container">
+        <div class="tft-contact-partners__marquee">
+          <div class="tft-contact-partners__track">
+            <img src="assets/img/logo1.png" alt="Partner" class="tft-contact-partners__logo" loading="lazy">
+            <img src="assets/img/logo2.png" alt="Partner" class="tft-contact-partners__logo" loading="lazy">
+            <img src="assets/img/logo3.png" alt="Partner" class="tft-contact-partners__logo" loading="lazy">
+            <img src="assets/img/logo4.png" alt="Partner" class="tft-contact-partners__logo" loading="lazy">
+            <img src="assets/img/logo5.png" alt="Partner" class="tft-contact-partners__logo" loading="lazy">
+            <img src="assets/img/logo1.png" alt="Partner" class="tft-contact-partners__logo" loading="lazy">
+            <img src="assets/img/logo2.png" alt="Partner" class="tft-contact-partners__logo" loading="lazy">
+            <img src="assets/img/logo3.png" alt="Partner" class="tft-contact-partners__logo" loading="lazy">
+            <img src="assets/img/logo4.png" alt="Partner" class="tft-contact-partners__logo" loading="lazy">
+            <img src="assets/img/logo5.png" alt="Partner" class="tft-contact-partners__logo" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="tft-contact-faq" id="wp-block-contact-faq">
+      <div class="tft-contact-faq__container">
+        <div class="tft-contact-faq__layout">
+          
+          <div class="tft-contact-faq__sidebar">
+            <span class="label">Answers</span>
+            <h2 class="title">FAQ</h2>
+            <p class="desc">Everything else you're wondering.</p>
+            
+            <div class="tft-contact-faq__cta">
+              <p>Have a question?</p>
+              <p>Ask anything before you commit &mdash; we would rather answer it now than after kickoff.</p>
+              <div class="tft-contact-faq__profile">
+                <img src="assets/img/tft-blog-1.jpg" alt="Director" class="avatar" loading="lazy">
+                <div class="info">
+                  <span class="name">GSL</span>
+                  <span class="role">FOUNDER</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tft-contact-faq__main">
+            <div class="tft-contact-faq__accordion">
+              
+              <div class="tft-contact-faq__item is-active" data-faq-item>
+                <button class="tft-contact-faq__header" data-faq-trigger aria-expanded="true">
+                  How do retainers actually work?
+                  <span class="icon">+</span>
+                </button>
+                <div class="tft-contact-faq__content">
+                  <div class="tft-contact-faq__inner">
+                    <p>Think of us as having a dedicated designer on your team for a flat monthly rate. You get a subscription of hours and you can request whatever you need — whether that's branding, project builds or small requests. We work regularly, can work through projects systematically.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tft-contact-faq__item" data-faq-item>
+                <button class="tft-contact-faq__header" data-faq-trigger aria-expanded="false">
+                  What if I don't use all my hours?
+                  <span class="icon">+</span>
+                </button>
+                <div class="tft-contact-faq__content">
+                  <div class="tft-contact-faq__inner">
+                    <p>Hours can be rolled over to the next month or banked for future larger initiatives, ensuring you always get full value from your investment.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tft-contact-faq__item" data-faq-item>
+                <button class="tft-contact-faq__header" data-faq-trigger aria-expanded="false">
+                  How fast can you start?
+                  <span class="icon">+</span>
+                </button>
+                <div class="tft-contact-faq__content">
+                  <div class="tft-contact-faq__inner">
+                    <p>Typical onboarding takes 3-5 business days. Once the contract is signed and the deposit is paid, we can begin immediately.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tft-contact-faq__item" data-faq-item>
+                <button class="tft-contact-faq__header" data-faq-trigger aria-expanded="false">
+                  Who will be working on my account?
+                  <span class="icon">+</span>
+                </button>
+                <div class="tft-contact-faq__content">
+                  <div class="tft-contact-faq__inner">
+                    <p>You'll have one direct line to the studio, plus our specialist designers and production partners depending on what the work needs.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         SECTION: GSL Footer (Footer)
+         ============================================= -->
+    <footer class="tft-ftr-brutalist" id="wp-block-footer">
+  <div class="tft-ftr-brutalist__grid">
+    <div class="tft-ftr-brutalist__block">
+      <div class="tft-ftr-brutalist__block-header">
+        <span class="tft-ftr-brutalist__block-title">01 / NAVIGATE</span>
+        <span class="tft-ftr-brutalist__block-square">&#9632;</span>
+      </div>
+      <div class="tft-ftr-brutalist__links-wrap">
+        <div class="tft-ftr-brutalist__col">
+          <a href="index.html" class="tft-ftr-brutalist__link">Frontpage</a>
+          <a href="about.html" class="tft-ftr-brutalist__link">The GSL</a>
+          <a href="work.html" class="tft-ftr-brutalist__link">Selected Works</a>
+          <a href="work.html" class="tft-ftr-brutalist__link">Archive</a>
+        </div>
+        <div class="tft-ftr-brutalist__col">
+          <a href="about.html" class="tft-ftr-brutalist__link">Capabilities</a>
+          <a href="work.html" class="tft-ftr-brutalist__link">Digital Design</a>
+          <a href="work.html" class="tft-ftr-brutalist__link">Brand Systems</a>
+          <a href="contact.html" class="tft-ftr-brutalist__link">Initiate Contact</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="tft-ftr-brutalist__block">
+      <div class="tft-ftr-brutalist__block-header">
+        <span class="tft-ftr-brutalist__block-title">02 / DIRECTORY</span>
+        <span class="tft-ftr-brutalist__block-square">&#9632;</span>
+      </div>
+      <div class="tft-ftr-brutalist__links-wrap">
+        <div class="tft-ftr-brutalist__col">
+          <a href="mailto:hello@gsl.studio" class="tft-ftr-brutalist__link">hello@gsl.studio</a>
+          <a href="tel:+96550000000" class="tft-ftr-brutalist__link">+965 5000 0000</a>
+          <span class="tft-ftr-brutalist__text" style="margin-top: 1rem;">Kuwait City, Kuwait</span>
+          <span class="tft-ftr-brutalist__text">By appointment only</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tft-ftr-brutalist__block">
+      <div class="tft-ftr-brutalist__block-header">
+        <span class="tft-ftr-brutalist__block-title">03 / NETWORK</span>
+        <span class="tft-ftr-brutalist__block-square">&#9632;</span>
+      </div>
+      <div class="tft-ftr-brutalist__links-wrap">
+        <div class="tft-ftr-brutalist__col">
+          <a href="#" class="tft-ftr-brutalist__link">Instagram</a>
+          <a href="#" class="tft-ftr-brutalist__link">LinkedIn</a>
+          <a href="#" class="tft-ftr-brutalist__link">Behance</a>
+          <a href="#" class="tft-ftr-brutalist__link">Dribbble</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tft-ftr-brutalist__marquee-wrap">
+    <p class="tft-ftr-brutalist__giant-text">GSL.<span>&reg;</span></p>
+  </div>
+
+  <div class="tft-ftr-brutalist__baseline">
+    <div class="tft-ftr-brutalist__copy">&copy;2026 GSL</div>
+    <div class="tft-ftr-brutalist__legal">
+      <a href="#" class="tft-ftr-brutalist__legal-link">TERMS AND CONDITIONS</a>
+      <a href="#" class="tft-ftr-brutalist__legal-link">PRIVACY POLICY</a>
+    </div>
+    <div class="tft-ftr-brutalist__credit-wrap">
+      <div class="tft-ftr-brutalist__credit">WEBSITE BY GSL</div>
+      <button class="tft-ftr-brutalist__btt" id="tft-scroll-top-ultimate" onclick="window.scrollTo({top: 0, behavior: 'smooth'});" aria-label="Back to Top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      </button>
+    </div>
+  </div>
+
+</footer>
+
+  </main>
+  <script defer src="assets/js/main.js"></script>
+</body>
+</html>
+
+
