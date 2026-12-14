@@ -2,6 +2,9 @@
 
 GSL branding portfolio. Static site built from the Zylyf template, filled with 34 extracted branding projects.
 
+**Live:** https://kiklaneamine.github.io/gsl-portfolio/
+**Repo:** https://github.com/kiklaneamine/gsl-portfolio
+
 ## Run it
 
 Double-click `index.html`, or serve it locally (recommended, some browsers block
@@ -50,6 +53,29 @@ Get-ChildItem *.html | ForEach-Object {
     Set-Content $_ -NoNewline
 }
 ```
+
+## Deploying
+
+Hosted on GitHub Pages, built from `main` at the repo root. Every file is
+relative-path only, so the site works equally at a domain root or under
+`/gsl-portfolio/`.
+
+To publish a change:
+
+```powershell
+git add -A
+git commit -m "describe the change"
+git push origin main
+```
+
+Pages rebuilds automatically in about a minute. Check status with:
+
+```powershell
+gh api repos/kiklaneamine/gsl-portfolio/pages/builds/latest
+```
+
+`404.html` is the custom not-found page. `.nojekyll` stops Pages from running
+the files through Jekyll.
 
 ## Notes
 
